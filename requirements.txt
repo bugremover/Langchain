@@ -1,0 +1,8 @@
+langchain_core
+python-dotenv
+langchain_openai
+langchain_community
+streamlit
+langserve
+fastapi
+uvicorn
